@@ -86,3 +86,7 @@ footer nav{display:flex;gap:24px;align-items:center}
 .private-office .line{max-width:42ch}
 .credentials{margin-top:18px;font-family:var(--mono);font-size:11px;line-height:1.8;letter-spacing:.07em;text-transform:uppercase;color:var(--paper-faint)}
 @media(max-width:480px){.private-office .kicker{flex-wrap:wrap}.private-office .location{margin-left:0;padding-left:12px}}
+
+/* A + C: one restrained line of context beneath the Terminus statement */
+.work-detail{margin-top:12px;max-width:44ch;font-size:14px;font-weight:300;line-height:1.7;color:var(--paper-dim)}
+.private-office .credentials{margin-top:18px}
