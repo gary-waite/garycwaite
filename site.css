@@ -79,3 +79,10 @@ footer a:hover{color:var(--red)}
 .not-found .return a:hover{color:var(--paper);border-color:var(--red)}
 footer nav{display:flex;gap:24px;align-items:center}
 @media(max-width:480px){footer nav{gap:18px}}
+
+/* Private Office: restrained identity and credentials */
+.private-office .kicker{gap:12px}
+.private-office .location{margin-left:8px;padding-left:20px;border-left:1px solid var(--rule);color:var(--paper-faint)}
+.private-office .line{max-width:42ch}
+.credentials{margin-top:18px;font-family:var(--mono);font-size:11px;line-height:1.8;letter-spacing:.07em;text-transform:uppercase;color:var(--paper-faint)}
+@media(max-width:480px){.private-office .kicker{flex-wrap:wrap}.private-office .location{margin-left:0;padding-left:12px}}
