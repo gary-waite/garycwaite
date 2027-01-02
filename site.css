@@ -39,6 +39,7 @@ body{background:var(--bg);color:var(--paper);font-family:var(--serif);-webkit-fo
 ::selection{background:var(--red);color:var(--bg)}
 a{color:var(--paper-dim);text-decoration:none;border-bottom:1px solid var(--rule);transition:color .2s,border-color .2s}
 a:hover{color:var(--paper);border-color:var(--red)}
+a:focus-visible{outline:2px solid var(--signal);outline-offset:5px;border-color:transparent;border-radius:1px}
 
 main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:12vh 28px 10vh;max-width:880px;margin:0 auto;width:100%}
 .kicker{display:flex;align-items:center;gap:14px;margin-bottom:38px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--paper-dim)}
@@ -53,7 +54,6 @@ h1 span{display:block;font-weight:300;font-style:italic;color:var(--red)}
 .track::before,.track::after{content:"";position:absolute;left:0;right:0;height:1px;background:var(--rule)}
 .track::before{top:10px}.track::after{top:24px}
 .track i{position:absolute;top:6px;width:1px;height:22px;background:var(--paper-faint);transform:skewX(-24deg)}
-
 .track i:nth-child(1){left:6%}
 .track i:nth-child(2){left:19%}
 .track i:nth-child(3){left:32%}
@@ -66,12 +66,14 @@ h1 span{display:block;font-weight:300;font-style:italic;color:var(--red)}
 footer{padding:26px 28px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--paper-faint);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:880px;margin:0 auto;width:100%}
 footer a{border:none;color:var(--paper-faint)}
 footer a:hover{color:var(--red)}
-
 .rv{opacity:0;transform:translateY(10px);animation:rv .9s ease forwards}
 .rv:nth-child(2){animation-delay:.15s}.rv:nth-child(3){animation-delay:.3s}.rv:nth-child(4){animation-delay:.45s}
 @keyframes rv{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;animation:none}.lamp{animation:none}}
-
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;animation:none}
+  .lamp{animation:none}
+  a{transition:none}
+}
 
 /* Custom 404 */
 .not-found .return{margin-top:34px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
@@ -80,13 +82,8 @@ footer a:hover{color:var(--red)}
 footer nav{display:flex;gap:24px;align-items:center}
 @media(max-width:480px){footer nav{gap:18px}}
 
-/* Private Office: restrained identity and credentials */
+/* Terminus: understated professional context */
 .private-office .kicker{gap:12px}
-.private-office .location{margin-left:8px;padding-left:20px;border-left:1px solid var(--rule);color:var(--paper-faint)}
 .private-office .line{max-width:42ch}
-.credentials{margin-top:18px;font-family:var(--mono);font-size:11px;line-height:1.8;letter-spacing:.07em;text-transform:uppercase;color:var(--paper-faint)}
-@media(max-width:480px){.private-office .kicker{flex-wrap:wrap}.private-office .location{margin-left:0;padding-left:12px}}
-
-/* A + C: one restrained line of context beneath the Terminus statement */
-.work-detail{margin-top:12px;max-width:44ch;font-size:14px;font-weight:300;line-height:1.7;color:var(--paper-dim)}
-.private-office .credentials{margin-top:18px}
+.work-detail{margin-top:14px;max-width:48ch;font-size:13px;font-weight:300;line-height:1.8;letter-spacing:.025em;color:var(--paper-faint)}
+@media(max-width:480px){.private-office .kicker{flex-wrap:wrap}}
