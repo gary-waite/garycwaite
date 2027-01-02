@@ -85,5 +85,5 @@ footer nav{display:flex;gap:24px;align-items:center}
 /* Terminus: understated professional context */
 .private-office .kicker{gap:12px}
 .private-office .line{max-width:42ch}
-.work-detail{margin-top:14px;max-width:48ch;font-size:13px;font-weight:300;line-height:1.8;letter-spacing:.025em;color:var(--paper-faint)}
+.work-detail{margin-top:14px;max-width:48ch;font-size:13px;font-weight:300;line-height:1.8;letter-spacing:.025em;color:var(--paper-dim)}
 @media(max-width:480px){.private-office .kicker{flex-wrap:wrap}}
