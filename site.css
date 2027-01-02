@@ -71,3 +71,22 @@ footer a:hover{color:var(--red)}
 .rv:nth-child(2){animation-delay:.15s}.rv:nth-child(3){animation-delay:.3s}.rv:nth-child(4){animation-delay:.45s}
 @keyframes rv{to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;animation:none}.lamp{animation:none}}
+
+
+/* Custom 404 */
+.not-found .return{margin-top:34px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.not-found .return a{color:var(--signal);border-color:var(--rule)}
+.not-found .return a:hover{color:var(--paper);border-color:var(--red)}
+footer nav{display:flex;gap:24px;align-items:center}
+@media(max-width:480px){footer nav{gap:18px}}
+
+/* Private Office: restrained identity and credentials */
+.private-office .kicker{gap:12px}
+.private-office .location{margin-left:8px;padding-left:20px;border-left:1px solid var(--rule);color:var(--paper-faint)}
+.private-office .line{max-width:42ch}
+.credentials{margin-top:18px;font-family:var(--mono);font-size:11px;line-height:1.8;letter-spacing:.07em;text-transform:uppercase;color:var(--paper-faint)}
+@media(max-width:480px){.private-office .kicker{flex-wrap:wrap}.private-office .location{margin-left:0;padding-left:12px}}
+
+/* A + C: one restrained line of context beneath the Terminus statement */
+.work-detail{margin-top:12px;max-width:44ch;font-size:14px;font-weight:300;line-height:1.7;color:var(--paper-dim)}
+.private-office .credentials{margin-top:18px}
